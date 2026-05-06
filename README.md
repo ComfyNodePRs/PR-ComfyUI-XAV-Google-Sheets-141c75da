@@ -13,7 +13,7 @@ Two simple nodes that load a **public Google Sheet** and let you pick text from 
 2. Clone this repository or create a new folder manually:
 
     cd ComfyUI/custom_nodes
-    git clone https://github.com/yourname/comfyui-google-sheets.git
+    git clone https://github.com/XAV-Games/ComfyUI-XAV-Google-Sheets.git
 
    Alternatively, just copy the files `__init__.py` and `nodes.py` into a new folder, e.g. `comfyui_google_sheets`.
 3. Install the required dependency:

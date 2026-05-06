@@ -16,11 +16,7 @@ Two simple nodes that load a **public Google Sheet** and let you pick text from 
     git clone https://github.com/XAV-Games/ComfyUI-XAV-Google-Sheets.git
 
    Alternatively, just copy the files `__init__.py` and `nodes.py` into a new folder, e.g. `comfyui_google_sheets`.
-3. Install the required dependency:
-
-    pip install requests
-
-4. Restart ComfyUI.
+3. Restart ComfyUI.
 
 ## How to Use
 

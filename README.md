@@ -50,6 +50,10 @@ Two simple nodes that load a **public Google Sheet** and let you pick text from 
 
 Use the standard `Show Text` node to display the selected value.
 
+<p align="center">
+  <img src="img/workflow.png" alt="Node view" width="100%"/>
+</p>
+
 ## Data Type
 
 A custom type `TABLE` is used internally to pass the matrix between these two nodes. It is not directly compatible with other nodes; if you need further processing, you can use a Python script node to manipulate the list.

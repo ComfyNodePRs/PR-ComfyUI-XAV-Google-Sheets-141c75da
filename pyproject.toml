@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-xav-google-sheets"
+version = "1.0.0"
+description = "Two simple nodes that load a public Google Sheet and let you pick text from any cell by row and column index."
+author = "XAV"
+license = {text = "MIT"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/XAV-Games/ComfyUI-XAV-Google-Sheets"
+
+[tool.comfy]
+PublisherId = "xav"
+DisplayName = "ComfyUI XAV Google Sheets"
+Icon = "https://xav.su/favicon_io/android-chrome-512x512.png"
